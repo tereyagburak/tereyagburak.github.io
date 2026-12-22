@@ -1,56 +1,104 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Video İzleme Platformu</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tereyagburak</title>
+  <meta name="description" content="Burak. Teknolojiye meraklı, ortaya karışık gidiyor.">
+  <link rel="icon" href="avatar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Video İzleme Platformu</h1>
-            <nav>
-                <a href="index.html">Ana Sayfa</a>
-                <a href="chat.html">Sohbet</a>
-            </nav>
-        </header>
+  <header class="top wrap">
+    <a class="who" href="#">
+      <img src="avatar.png" width="40" height="40" alt="">
+      <span>tereyagburak</span>
+    </a>
+    <nav aria-label="Sayfa">
+      <a href="#projeler">projeler</a>
+      <a href="#ulas">ulaş</a>
+    </nav>
+  </header>
 
-        <main>
-            <section class="upload-section">
-                <h2>Video Yükle</h2>
-                <div class="upload-area" id="dropZone">
-                    <i class="fas fa-cloud-upload-alt"></i>
-                    <p>Videoyu buraya sürükleyin veya seçin</p>
-                    <input type="file" id="fileInput" accept="video/*">
-                </div>
-                <div class="progress-bar" id="uploadProgress" style="display: none;">
-                    <div class="progress"></div>
-                </div>
-            </section>
+  <main>
+    <section class="hero wrap">
+      <div>
+        <h1>adım Burak.<br>nette <span class="mark">tereyagburak</span>.</h1>
+        <p class="lead">teknolojiye büyük ilgim var. bir şey öğrendiğim yok. ortaya karışık gidiyorum.</p>
+        <p>Windows araçları, bir Minecraft launcher'ı, eski bir yazıcı için Android uygulaması… canım ne isterse onu kurcalıyorum.</p>
+      </div>
 
-            <section class="video-player-section">
-                <h2>Video Oynatıcı</h2>
-                <div class="video-container">
-                    <video id="videoPlayer" controls>
-                        <p>Tarayıcınız video elementini desteklemiyor.</p>
-                    </video>
-                </div>
-            </section>
+      <div class="kitchen">
+        <button type="button" id="butter" class="butter" aria-label="Tereyağından bir dilim kes">
+          <span class="block"><span class="wrapper">tereyağ</span></span>
+        </button>
+        <div id="slices" class="slices" aria-hidden="true"></div>
+        <p id="note" class="note" aria-live="polite">tereyağına tıkla, dilim kes.</p>
+      </div>
+    </section>
 
-            <section class="video-list-section">
-                <h2>Video Listesi</h2>
-                <div class="video-grid" id="videoList">
-                    <!-- Video listesi buraya dinamik olarak eklenecek -->
-                </div>
-            </section>
-        </main>
+    <section id="projeler" class="wrap">
+      <h2>yaptığım şeyler</h2>
 
-        <footer>
-            <p>&copy; 2024 Video İzleme Platformu</p>
-        </footer>
-    </div>
-    <script src="app.js"></script>
+      <article class="feature">
+        <div>
+          <h3><a href="https://github.com/tereyagburak/ohmycapT">ohmycapT</a></h3>
+          <p>Canon'un Android sürücüsü çıkarmadığı emektar lazer yazıcılardan (LBP2900 / LBP3000 gibi) telefonla çıktı almak için. Gerçek yazıcıda denendi.</p>
+          <p class="small">Yapay zekâyla sohbet ede ede yazıldı. Sistem genelindeki “Yazdır” menüsü şimdilik çalışmıyor, çıktı uygulamanın içinden alınıyor.</p>
+        </div>
+        <p class="lang">Kotlin</p>
+      </article>
+
+      <ul class="list">
+        <li>
+          <a href="https://github.com/tereyagburak/honaviewer">honaviewer</a>
+          <p>Basit bir resim görüntüleyici.</p>
+          <span>Visual Basic .NET</span>
+        </li>
+        <li>
+          <a href="https://github.com/tereyagburak/teremc">teremc</a>
+          <p>Minecraft launcher'ı.</p>
+          <span>C#</span>
+        </li>
+        <li>
+          <a href="https://github.com/tereyagburak/terepad">terepad</a>
+          <p>Metin editörü. Canım sıkıldı, arşivledim; daha güzeli “çok yakında”.</p>
+          <span>Visual Basic .NET · arşivde</span>
+        </li>
+        <li>
+          <a href="https://github.com/tereyagburak/SitWatch-FixedLegacy">SitWatch-FixedLegacy</a>
+          <p>Flask ile yapılan SitWatch'ın eski sürümü.</p>
+          <span>Python</span>
+        </li>
+        <li>
+          <a href="https://github.com/tereyagburak/sitinstaller">SitInstaller</a>
+          <p>SitWatch'tan video indirirdi. Siteye indirme butonu gelince işi bitti.</p>
+          <span>C# · geliştirilmiyor</span>
+        </li>
+        <li>
+          <a href="https://github.com/tereyagburak/tereyagtools">TereyagTools</a>
+          <p>Windows için kişiselleştirme aracı. “buney la???” dedim ve kapattım.</p>
+          <span>Python · arşivde</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="ulas" class="wrap contact">
+      <h2>bana ulaş</h2>
+      <p>bunlardan birinde denk geliriz.</p>
+      <div class="links">
+        <a class="btn" href="https://discord.com/users/939494899894583316">Discord: teremyagbt</a>
+        <a class="btn alt" href="https://github.com/tereyagburak">GitHub</a>
+        <a class="btn alt" href="https://x.com/Tereyagburak">X: @Tereyagburak</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">çok bir bilgiye gerek yok. evet, bu kadardı.</footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
